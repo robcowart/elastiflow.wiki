@@ -1,1 +1,1 @@
-Welcome to the elastiflow wiki!
+Welcome to the ElastiFlow wiki!
